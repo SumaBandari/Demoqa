@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-05T20:15:55 IST" name="DemoQA Suite" finished-at="2025-08-05T20:18:07 IST" duration-ms="131632">
+    <groups>
+    </groups>
+    <test started-at="2025-08-05T20:15:55 IST" name="Login Test" finished-at="2025-08-05T20:18:07 IST" duration-ms="131632">
+      <class name="com.demoqa.tests.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.demoqa.tests.tests.LoginTest@385c9627]" started-at="2025-08-05T20:15:55 IST" name="setup" finished-at="2025-08-05T20:16:04 IST" duration-ms="9004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginFromExcel(java.lang.String,java.lang.String)[pri:0, instance:com.demoqa.tests.tests.LoginTest@385c9627]" started-at="2025-08-05T20:16:06 IST" name="testLoginFromExcel" data-provider="loginData" finished-at="2025-08-05T20:16:06 IST" duration-ms="0" status="FAIL">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Data Provider public java.lang.Object[][] com.demoqa.tests.tests.LoginTest.loginDataProvider() returned a null value]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Data Provider public java.lang.Object[][] com.demoqa.tests.tests.LoginTest.loginDataProvider() returned a null value
+at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:159)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:812)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:737)
+at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:915)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginFromExcel -->
+        <test-method signature="testLoginSuccess()[pri:0, instance:com.demoqa.tests.tests.LoginTest@385c9627]" started-at="2025-08-05T20:16:06 IST" name="testLoginSuccess" finished-at="2025-08-05T20:18:06 IST" duration-ms="119499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginSuccess -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.demoqa.tests.tests.LoginTest@385c9627]" started-at="2025-08-05T20:18:06 IST" name="teardown" finished-at="2025-08-05T20:18:07 IST" duration-ms="921" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.demoqa.tests.tests.LoginTest -->
+    </test> <!-- Login Test -->
+  </suite> <!-- DemoQA Suite -->
+</testng-results>
