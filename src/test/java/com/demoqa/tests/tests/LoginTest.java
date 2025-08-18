@@ -22,7 +22,7 @@ public class LoginTest extends BaseTest {
         loginPage.login(username, password);
 
         takeScreenshot("Login_" + username);
-
+//Testing Jenkins
         Assert.assertTrue(loginPage.isLogoutVisible(),
                 "Login failed for user: " + username);
     }
