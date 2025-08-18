@@ -1,0 +1,32 @@
+pipeline {
+    agent any
+
+    tools {
+        // Use the names you configured in "Manage Jenkins → Tools"
+        jdk 'JDK21'
+        maven 'Maven3'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                git branch: 'main', url: 'https://github.com/<your-username>/<your-repo>.git'
+            }
+        }
+
+        stage('Build & Run Tests') {
+            steps {
+                bat 'mvn clean test'
+            }
+        }
+    }
+
+    post {
+        always {
+            // Collect test results so Jenkins shows them
+            junit '**/target/surefire-reports/TEST-*.xml'
+            // If using TestNG plugin:
+            // publishTestNGResults testNGpattern: '**/target/surefire-reports/testng-results.xml', escapeTestDescp: true, escapeExceptionMsg: true
+        }
+    }
+}
