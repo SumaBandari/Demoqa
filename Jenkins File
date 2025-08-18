@@ -10,7 +10,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/<your-username>/<your-repo>.git'
+                git branch: 'main', url: 'https://github.com/SumaBandari/Demoqa/tree/master'
             }
         }
 
@@ -24,9 +24,9 @@ pipeline {
     post {
         always {
             // Collect test results so Jenkins shows them
-            junit '**/target/surefire-reports/TEST-*.xml'
+          //  junit '**/target/surefire-reports/TEST-*.xml'
             // If using TestNG plugin:
-            // publishTestNGResults testNGpattern: '**/target/surefire-reports/testng-results.xml', escapeTestDescp: true, escapeExceptionMsg: true
+            publishTestNGResults testNGpattern: '**/target/surefire-reports/testng-results.xml', escapeTestDescp: true, escapeExceptionMsg: true
         }
     }
 }
